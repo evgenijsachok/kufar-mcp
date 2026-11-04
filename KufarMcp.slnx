@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/KufarMcp/KufarMcp.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/KufarMcp.Tests/KufarMcp.Tests.csproj" />
+  </Folder>
+</Solution>

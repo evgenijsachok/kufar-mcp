@@ -1,0 +1,9 @@
+[
+  { "id": "TC-25", "tool": "session_status", "expect": { "contains": ["\"logged_in\":true"] } },
+  { "id": "TC-31", "tool": "get_my_ads_counts", "expect": { "contains": ["Активные", "Неактивные"] } },
+  { "id": "TC-32", "tool": "get_my_ads", "args": { "status": "active" }, "expect": { "contains": ["\"status\":\"active\"", "\"views\":", "\"days_left\":"], "not_contains": ["@", "\"phone\":\"375"] } },
+  { "id": "TC-x3", "tool": "get_my_ads", "args": { "status": "published" }, "expect": { "error": true } },
+  { "id": "TC-36", "tool": "list_saved_searches", "expect": { "contains": ["\"searches\":", "\"total_new_items\":"] } },
+  { "id": "TC-37", "tool": "get_unread_count", "expect": { "contains": ["\"unread\":"] } },
+  { "id": "TC-38", "tool": "list_conversations", "args": { "limit": 2 }, "expect": { "contains": ["\"conversations\":", "\"last_message\":"] } }
+]

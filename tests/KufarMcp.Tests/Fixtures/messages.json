@@ -1,0 +1,40 @@
+{
+  "items": 2,
+  "limit": 3,
+  "offset": 0,
+  "conversation_info": {
+    "conversation_id": "00000000-0000-0000-0000-000000000001",
+    "client_conversation_id": null,
+    "ad_info": {
+      "id": 1000000003,
+      "subject": "Офисный стул",
+      "image_url": "https://rms.kufar.by/v1/prc_thumbs/adim1/x.jpg",
+      "price_byn": "9000",
+      "price_eur": "0",
+      "price_usd": "0",
+      "currency": "BYN",
+      "link": "https://www.kufar.by/item/1000000003",
+      "status": "active",
+      "is_mine": false
+    },
+    "participant_info": { "id": "O_participant", "name": "Пользователь", "avatar_url": "" },
+    "unseen": 1,
+    "last_message": {
+      "id": "m2",
+      "is_mine": false,
+      "read": false,
+      "deleted": false,
+      "preview": "Ещё актуально?",
+      "timestamp": "2026-10-12T17:00:00Z",
+      "attachments_count": 0
+    },
+    "total_messages_count": 2,
+    "is_blocked": false,
+    "created_at": "2026-10-12T16:57:22Z",
+    "updated_at": "2026-10-12T17:03:32Z"
+  },
+  "messages": [
+    { "message_id": "m2", "type": "text", "text": "Ещё актуально?", "is_mine": false, "read": false, "deleted": false, "created_at": "2026-10-12T17:00:00Z" },
+    { "message_id": "m1", "type": "text", "text": "Добрый день", "is_mine": true, "read": true, "deleted": true, "created_at": "2026-10-12T16:57:22Z" }
+  ]
+}

@@ -1,0 +1,12 @@
+[
+  { "id": "TC-01", "tool": "tools/list", "expect": { "contains": ["search_ads", "get_my_ads", "delete_my_ad", "send_message", "login"] } },
+  { "id": "TC-10", "tool": "list_regions", "expect": { "contains": ["\"id\":7", "Минск", "Фрунзенский"] } },
+  { "id": "TC-11", "tool": "list_categories", "args": { "search": "телефон" }, "expect": { "contains": ["17010", "Мобильные телефоны"] } },
+  { "id": "TC-12", "tool": "search_ads", "args": { "query": "iphone", "category": "17010", "region": 7, "priceMax": 500, "condition": "used", "size": 2 }, "expect": { "contains": ["\"total\":", "\"price_byn\":", "Б/у", "next_cursor"] } },
+  { "id": "TC-15", "tool": "find_new_ads", "args": { "since": "2026-01-01T00:00:00Z", "query": "велосипед", "maxResults": 3 }, "expect": { "contains": ["\"count\":3"] } },
+  { "id": "TC-16", "tool": "search_ads", "args": { "category": "17010", "region": 7, "areas": [22], "seller": "private", "photoOnly": true, "size": 1 }, "expect": { "contains": ["Центральный", "\"company\":false"] } },
+  { "id": "TC-x1", "tool": "search_ads", "args": { "condition": "broken" }, "expect": { "error": true } },
+  { "id": "TC-20", "tool": "send_message", "args": { "conversationId": "x", "text": "test" }, "expect": { "contains": ["Not sent"] } },
+  { "id": "TC-43", "tool": "delete_saved_search", "args": { "searchId": "x" }, "expect": { "contains": ["Not done"] } },
+  { "id": "TC-x2", "tool": "delete_my_ad", "args": { "adId": 1 }, "expect": { "contains": ["Not done"] } }
+]

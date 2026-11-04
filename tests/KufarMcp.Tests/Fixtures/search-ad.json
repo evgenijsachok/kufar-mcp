@@ -1,0 +1,30 @@
+{
+  "account_id": "O_obfuscated_token",
+  "account_parameters": [{ "pl": "Имя", "vl": "", "p": "name", "v": "Продавец", "pu": "nme" }],
+  "ad_id": 1000000001,
+  "ad_link": "https://www.kufar.by/item/1000000001",
+  "ad_parameters": [
+    { "pl": "Подкатегория", "vl": "Мобильные телефоны", "p": "category", "v": 17010, "pu": "cat" },
+    { "pl": "Регион", "vl": "Минск", "p": "region", "v": 7, "pu": "rgn" },
+    { "pl": "Город / Район", "vl": "Октябрьский", "p": "area", "v": "28", "pu": "ar" },
+    { "pl": "Производитель", "vl": "Apple", "p": "phones_brand", "v": "5", "pu": "pb" },
+    { "pl": "Цвет", "vl": ["Чёрный", "Серый"], "p": "color", "v": ["1", "2"], "pu": "clr" },
+    { "pl": "Состояние", "vl": "Б/у", "p": "condition", "v": "1", "pu": "cnd" },
+    { "pl": "Товары с Куфар Доставкой", "vl": "", "p": "delivery_enabled", "v": true, "pu": "dle" }
+  ],
+  "body": "Есть мелкие царапины, всё работает.",
+  "calculator": [{ "currency": "USD", "price": "9067", "price_per_meter": null }],
+  "category": "17010",
+  "company_ad": false,
+  "currency": "BYR",
+  "images": [
+    { "id": "0000", "media_storage": "rms", "path": "adim1/aaaa-1111.jpg", "yams_storage": false },
+    { "id": "1234567890", "media_storage": "yams", "path": "", "yams_storage": true }
+  ],
+  "list_time": "2026-11-04T09:32:28Z",
+  "paid_services": { "halva": false, "highlight": false, "polepos": false, "ribbons": null },
+  "phone_hidden": true,
+  "price_byn": "27000",
+  "price_usd": "9067",
+  "subject": "iPhone X"
+}
