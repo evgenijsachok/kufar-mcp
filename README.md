@@ -17,7 +17,7 @@ Claude: 1 active: "Летние шины 205/55 R16", 200 BYN, 24 views, 1 favor
 
 > Unofficial project, not affiliated with Kufar. It talks to the same web API the site uses, so it can
 > break when Kufar changes it. Kufar's terms don't welcome automation: this is built for one person
-> managing their own account, not for scraping.
+> managing their own account, not for scraping. See [Legal](#legal).
 
 ## What it's good for
 
@@ -164,6 +164,36 @@ python -X utf8 tests/smoke/mcp_smoke.py src/KufarMcp/bin/Debug/net10.0/KufarMcp.
 ```
 
 Issues and pull requests are welcome, especially for the untested tools and district ids outside Minsk.
+
+## Legal
+
+This is an unofficial client for your own Kufar account. It isn't affiliated with, endorsed by or
+connected to Kufar. "Kufar" is used only to say which site the tool works with.
+
+**Intended use**
+
+- your own account, signed in by you in your own browser;
+- personal buying and selling;
+- low request volume, about what a person clicking through the site would do.
+
+**Don't use it to**
+
+- access someone else's account or session token without their consent;
+- bulk-download the catalog, or republish or sell Kufar data;
+- process other people's messages or personal data for a business without meeting data protection law.
+  In Belarus that's Law No. 99-Z "On Personal Data Protection". Anything the model reads is sent to your
+  AI provider, which can be a cross-border transfer.
+
+**What this project won't do**
+
+The server doesn't bypass captchas, rate limits or any other protection. Pull requests that add protection
+bypass, multi-account use or bulk scraping won't be accepted.
+
+Kufar's user agreement may restrict automated access, and your account can be limited for using this tool.
+You're responsible for how you use it. The software is provided "as is" under the MIT License, without
+warranty of any kind.
+
+If you represent Kufar and have concerns about this project, please open an issue and I'll respond.
 
 ## License
 
