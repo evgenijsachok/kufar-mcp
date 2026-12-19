@@ -4,7 +4,7 @@ WORKDIR /src
 
 COPY . . 
 
-RUN dotnet publish -c Release -о /out.
+RUN dotnet publish KufarMcp.sln -c Release -o out.
 
 FROM mcr.microsoft.com/dotnet/aspnet:9.0
 
