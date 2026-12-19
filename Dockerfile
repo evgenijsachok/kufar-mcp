@@ -10,7 +10,7 @@ FROM mcr.microsoft.com/dotnet/aspnet:9.0
 
 WORKDIR /app
 
-COPY --from=build /out.
+COPY --from=build /out .
 
 EXPOSE 8080
 
