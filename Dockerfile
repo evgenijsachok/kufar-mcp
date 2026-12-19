@@ -9,4 +9,4 @@ WORKDIR /app
 COPY --from=build /app .
 ENV PORT=8080
 EXPOSE $PORT
-ENTRYPOINT—
+ENTRYPOINT ["dotnet", "KufarMcp.dll"]
