@@ -4,9 +4,7 @@ WORKDIR /src
 
 COPY . . 
 
-RUN dotnet restore KufarMcp.sln.
-
-RUN dotnet publish -c Release -o /out
+RUN dotnet publish KufarMcp.sIn -c Release -о /out.
 
 FROM mcr.microsoft.com/dotnet/aspnet:9.0
 
