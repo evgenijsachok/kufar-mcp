@@ -4,7 +4,7 @@ WORKDIR /src
 
 COPY . . 
 
-RUN dotnet restore
+RUN dotnet restore KufarMcp.sln.
 
 RUN dotnet publish -c Release -o /out
 
